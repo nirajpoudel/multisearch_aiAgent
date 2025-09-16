@@ -52,9 +52,9 @@ spell_check:
 spell_fix:
 	codespell --toml pyproject.toml -w
 
-######################
+#######################
 # HELP
-######################
+#######################
 
 help:
 	@echo '----'
